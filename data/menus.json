@@ -1,0 +1,175 @@
+[
+    {
+      "menuId": "ai-1",
+      "boothId": "ai",
+      "name": "오뎅탕",
+      "price": 9000,
+      "soldOut": false
+    },
+    {
+      "menuId": "ai-2",
+      "boothId": "ai",
+      "name": "로제 파스타",
+      "price": 10000,
+      "soldOut": false
+    },
+    {
+      "menuId": "ai-3",
+      "boothId": "ai",
+      "name": "두부 김치",
+      "price": 9000,
+      "soldOut": false
+    },
+    {
+      "menuId": "ai-4",
+      "boothId": "ai",
+      "name": "꿀 토마토",
+      "price": 5000,
+      "soldOut": false
+    },
+  
+    {
+      "menuId": "council-1",
+      "boothId": "council",
+      "name": "슬러시",
+      "price": 1000,
+      "soldOut": false
+    },
+    {
+      "menuId": "council-2",
+      "boothId": "council",
+      "name": "타투 스티커",
+      "price": 1000,
+      "soldOut": false
+    },
+    {
+      "menuId": "council-3",
+      "boothId": "council",
+      "name": "재학생 띠지",
+      "price": 30000,
+      "soldOut": false
+    },
+    {
+        "menuId": "council-4",
+        "boothId": "council",
+        "name": "외부인 띠지",
+        "price": 60000,
+        "soldOut": false
+    },
+  
+    {
+      "menuId": "mecha-1",
+      "boothId": "mecha",
+      "name": "감자전",
+      "price": 6000,
+      "soldOut": false
+    },
+    {
+      "menuId": "mecha-2",
+      "boothId": "mecha",
+      "name": "오뎅탕",
+      "price": 7000,
+      "soldOut": false
+    },
+    {
+      "menuId": "mecha-3",
+      "boothId": "mecha",
+      "name": "닭껍질튀김",
+      "price": 5000,
+      "soldOut": false
+    },
+    {
+      "menuId": "mecha-4",
+      "boothId": "mecha",
+      "name": "매운오징어볶음",
+      "price": 8000,
+      "soldOut": false
+    },
+  
+    {
+      "menuId": "electric-1",
+      "boothId": "electric",
+      "name": "삼겹살",
+      "price": 15000,
+      "soldOut": false
+    },
+    {
+      "menuId": "electric-2",
+      "boothId": "electric",
+      "name": "냉면육수",
+      "price": 2000,
+      "soldOut": false
+    },
+    {
+      "menuId": "electric-3",
+      "boothId": "electric",
+      "name": "명이나물",
+      "price": 2000,
+      "soldOut": false
+    },
+    {
+        "menuId": "electric-4",
+        "boothId": "electric",
+        "name": "파채",
+        "price": 2000,
+        "soldOut": false
+    },
+  
+    {
+      "menuId": "machine-1",
+      "boothId": "machine",
+      "name": "우동",
+      "price": 6000,
+      "soldOut": false
+    },
+    {
+      "menuId": "machine-2",
+      "boothId": "machine",
+      "name": "국물 닭발",
+      "price": 9000,
+      "soldOut": false
+    },
+    {
+      "menuId": "machine-3",
+      "boothId": "machine",
+      "name": "주먹밥",
+      "price": 3000,
+      "soldOut": false
+    },
+    {
+      "menuId": "machine-4",
+      "boothId": "machine",
+      "name": "계란찜",
+      "price": 5000,
+      "soldOut": false
+    },
+
+    {
+      "menuId": "bio-1",
+      "boothId": "bio",
+      "name": "우삼겹 숙주볶음",
+      "price": 12000,
+      "soldOut": false
+    },
+    {
+      "menuId": "bio-2",
+      "boothId": "bio",
+      "name": "화산마라전골",
+      "price": 24000,
+      "soldOut": false
+    },
+    {
+      "menuId": "bio-3",
+      "boothId": "bio",
+      "name": "염통꼬치",
+      "price": 5000,
+      "soldOut": false
+    },
+    {
+      "menuId": "bio-4",
+      "boothId": "bio",
+      "name": "연유옥수수",
+      "price": 4000,
+      "soldOut": false
+    }
+  ]

@@ -1,0 +1,80 @@
+[
+    {
+      "boothId": "ai",
+      "number": "15",
+      "name": "인공지능학과",
+      "shortName": "인공",
+      "type": "소개팅부스 + 주점",
+      "description": "인공적인 만남을 추구! 인공지능학과 소개팅 주점입니다.",
+      "position": {
+        "x": -3,
+        "y": 0,
+        "z": -4
+      }
+    },
+    {
+      "boothId": "council",
+      "number": "S1",
+      "name": "총학생회",
+      "shortName": "총학",
+      "type": "운영 부스",
+      "description": "한울제 운영 안내와 이벤트를 진행하는 총학생회 부스입니다.",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": -4
+      }
+    },
+    {
+      "boothId": "mecha",
+      "number": "5",
+      "name": "메카트로닉스공학과",
+      "shortName": "메카",
+      "type": "주점",
+      "description": "강릉행 메카급행! 메카트로닉스공학과 주점입니다.",
+      "position": {
+        "x": -5,
+        "y": 0,
+        "z": -1
+      }
+    },
+    {
+      "boothId": "electric",
+      "number": "16",
+      "name": "전기공학과",
+      "shortName": "전기",
+      "type": "주점",
+      "description": "바베큐 발전소! 전기공학과 주점입니다.",
+      "position": {
+        "x": -5,
+        "y": 0,
+        "z": 2
+      }
+    },
+    {
+      "boothId": "machine",
+      "number": "4",
+      "name": "기계공학과",
+      "shortName": "기계",
+      "type": "주점",
+      "description": "볼트 한잔 너트 한입! 기계공학과 주점입니다",
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "boothId": "bio",
+      "number": "10",
+      "name": "생명화학공학과",
+      "shortName": "생명",
+      "type": "주점",
+      "description": "마라 실험실! 생명화학공학과 주점입니다.",
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 3
+      }
+    }
+  ]

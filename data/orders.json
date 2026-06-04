@@ -1,0 +1,63 @@
+[
+  {
+    "orderId": "H20260528-council-001",
+    "boothId": "council",
+    "boothName": "총학생회",
+    "customerName": "김태현",
+    "phone": "1752",
+    "items": [
+      {
+        "menuId": "council-1",
+        "name": "슬러시",
+        "price": 1000,
+        "quantity": 2,
+        "itemTotal": 2000
+      },
+      {
+        "menuId": "council-2",
+        "name": "타투 스티커",
+        "price": 1000,
+        "quantity": 3,
+        "itemTotal": 3000
+      },
+      {
+        "menuId": "council-3",
+        "name": "재학생 띠지",
+        "price": 30000,
+        "quantity": 2,
+        "itemTotal": 60000
+      }
+    ],
+    "totalPrice": 65000,
+    "request": "소스 많이 주세요",
+    "status": "주문 접수",
+    "createdAt": "2026. 5. 28. 오후 4:09:14"
+  },
+  {
+    "orderId": "H20260604-mecha-001",
+    "boothId": "mecha",
+    "boothName": "메카트로닉스공학과",
+    "customerName": "김태현",
+    "phone": "1232",
+    "items": [
+      {
+        "menuId": "mecha-1",
+        "name": "감자전",
+        "price": 6000,
+        "quantity": 1,
+        "itemTotal": 6000
+      },
+      {
+        "menuId": "mecha-2",
+        "name": "오뎅탕",
+        "price": 7000,
+        "quantity": 1,
+        "itemTotal": 7000
+      }
+    ],
+    "totalPrice": 13000,
+    "request": "dasda",
+    "status": "주문 접수",
+    "createdAt": "2026. 6. 4. 오후 1:47:18"
+  }
+]

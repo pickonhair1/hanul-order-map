@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>한울제 부스 주문</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="page-header">
+      <div>
+        <p class="sub-title">HANUL FESTIVAL ORDER</p>
+        <h1 id="boothTitle">부스 주문</h1>
+        <p id="boothDesc" class="desc">메뉴를 불러오는 중입니다.</p>
+      </div>
+
+      <a class="back-link" href="./index.html">← 3D 지도 돌아가기</a>
+    </header>
+
+    <main class="order-layout">
+      <section class="menu-section">
+        <h2>메뉴 선택</h2>
+        <div id="menuList" class="menu-list">
+          메뉴를 불러오는 중입니다.
+        </div>
+      </section>
+
+      <section class="order-section">
+        <h2>주문 정보</h2>
+
+        <div class="total-box">
+          <span>총 주문 금액</span>
+          <strong id="totalPrice">0원</strong>
+        </div>
+
+        <div class="form-group">
+          <label for="customerName">주문자 이름</label>
+          <input type="text" id="customerName" placeholder="예: 김태현" />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">전화번호 뒷자리</label>
+          <input type="text" id="phone" placeholder="예: 0606" maxlength="4" />
+        </div>
+
+        <div class="form-group">
+          <label for="request">요청사항</label>
+          <textarea id="request" placeholder="예: 소스 많이 주세요"></textarea>
+        </div>
+
+        <button id="orderButton" class="primary-button">주문하기</button>
+
+        <div id="orderResult" class="order-result hidden"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./js/order.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>주문 조회</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="page-header">
+      <div>
+        <p class="sub-title">HANUL FESTIVAL ORDER CHECK</p>
+        <h1>주문 조회</h1>
+        <p class="desc">주문번호를 입력하면 현재 주문 상태를 확인할 수 있습니다.</p>
+      </div>
+
+      <a class="back-link" href="./index.html">← 3D 지도 돌아가기</a>
+    </header>
+
+    <main class="lookup-layout">
+      <section class="lookup-card">
+        <h2>주문번호 입력</h2>
+
+        <div class="lookup-form">
+          <input 
+            type="text" 
+            id="orderIdInput" 
+            placeholder="예: H20260528-ai-001"
+          />
+          <button id="lookupButton" class="primary-button">조회하기</button>
+        </div>
+
+        <div id="lookupResult" class="lookup-result hidden"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./js/lookup.js"></script>
+</body>
+</html>

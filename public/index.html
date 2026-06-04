@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>한울제 3D 부스 지도</title>
+  <link rel="stylesheet" href="./css/style.css" />
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="side-bar">
+      <div class="logo-box">
+        <div class="logo-icon">H</div>
+        <div>
+          <h2>한울제</h2>
+          <p>3D ORDER MAP</p>
+        </div>
+      </div>
+
+      <nav class="side-nav">
+        <a class="active" href="./index.html">3D 축제맵</a>
+        <a id="sideOrderLink" href="./order.html?boothId=ai">주문하기</a>
+        <a href="./lookup.html">주문 조회</a>
+        <a id="sideAdminLink" href="./admin.html?boothId=ai">관리자 페이지</a>
+      </nav>
+
+      <div class="side-info">
+        <strong>조작 방법</strong>
+        <p>드래그: 시점 회전</p>
+        <p>스크롤: 확대 / 축소</p>
+        <p>부스 클릭: 상세 정보</p>
+      </div>
+    </aside>
+
+    <main class="main-dashboard">
+      <header class="dashboard-header">
+        <div>
+          <p class="sub-title">HANUL FESTIVAL 3D MAP</p>
+          <h1>3D로 보는 한울제 부스 지도</h1>
+          <p class="desc">부스를 클릭하면 메뉴 확인 및 주문 페이지로 이동할 수 있습니다.</p>
+        </div>
+
+        <div class="header-badge">서버 연동 주문 플랫폼</div>
+      </header>
+
+      <section class="dashboard-grid">
+        <div class="map-panel">
+          <div id="threeContainer"></div>
+
+          <div class="map-floating-guide">
+            <strong>무대 방향 기준 3D 배치도</strong>
+            <span>인공 · 총학 · 메카 · 전기 · 기계 · 생명 구현</span>
+          </div>
+        </div>
+
+        <aside class="booth-panel">
+          <div class="booth-preview">
+            <span id="boothNumber" class="booth-number">15</span>
+            <h2 id="boothName">인공지능학과</h2>
+            <p id="boothType">소개팅부스 + 주점</p>
+          </div>
+
+          <p id="boothDesc" class="booth-desc">
+            인공적인 만남을 추구! 인공지능학과 소개팅 주점입니다.
+          </p>
+
+          <div class="panel-section">
+            <h3>대표 메뉴</h3>
+            <div id="menuPreviewList" class="preview-menu-list">
+              메뉴를 불러오는 중입니다.
+            </div>
+          </div>
+
+          <div class="panel-buttons">
+            <a id="orderLink" class="primary-button link-button" href="./order.html?boothId=ai">
+              주문하러 가기
+            </a>
+            <a id="adminLink" class="small-button link-button" href="./admin.html?boothId=ai">
+              관리자 페이지
+            </a>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./js/map3d.js"></script>
+</body>
+</html>
